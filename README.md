@@ -33,6 +33,6 @@ This prevents the user from navigating back once they’ve reached the final ste
 
 ---
 
-## 📸 Demo (with fun add-ons)
+## 📸 Demo
 ![Demo gif](https://github.com/user-attachments/assets/91429579-52e7-4944-9279-e00d0ac5c284)
 
