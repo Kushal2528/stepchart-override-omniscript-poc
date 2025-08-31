@@ -1,0 +1,107 @@
+.omni-stepchart-button {
+  padding: 0;
+  outline: none;
+  border-top-width: 0.5px;
+  border-bottom-width: 0.5px;
+}
+
+.omni-stepchart-button:focus {
+  box-shadow: var(--lwc-colorBackgroundAlt, rgb(255, 255, 255)) 0 0 0 4px, 0 0 3px 4px var(--lwc-colorAccessibleActive, rgb(1, 68, 134));
+}
+
+.omni-stepchart-content {
+  padding-bottom: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.slds-progress__item .omni-stepchart-button-pristine {
+  border-color: rgb(255, 255, 255);
+  background-color: var(--lwc-colorTextButtonDefaultDisabled, rgb(217, 219, 221));
+}
+.omni-hz-stepchart-popover {
+  position: absolute;
+  top: -2.8rem;
+  left: calc(50% + 10px);
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.omni-hz-stepchart-list-item:hover .omni-hz-stepchart-popover,
+.omni-hz-stepchart-list-item:focus .omni-hz-stepchart-popover {
+  visibility: visible;
+}
+
+.omni-hz-stepchart-popover-container .omni-hz-stepchart-popover {
+  visibility: hidden;
+}
+
+.omni-hz-stepchart-label {
+  left: calc(-50% + 8px);
+  top: 5px;
+  max-width: 30rem;
+  white-space: nowrap;
+}
+
+.omni-hz-stepchart-completed-icon {
+  height: 0.875rem;
+  width: 0.875rem;
+}
+
+.slds-progress__item .omni-stepchart-button-pristine {
+  border-color: rgb(255, 255, 255);
+  background-color: var(--lwc-colorTextButtonDefaultDisabled, rgb(217, 219, 221));
+}
+/*------------------------------------Remove this----------------------------*/
+.fun-modal .modal-content {
+  background: linear-gradient(135deg, #ff4d4d, #990000);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: modalEnter 0.7s ease-out;
+}
+
+.fun-modal .naruto-img {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 15px;
+  animation: bounceIn 1s;
+}
+
+.fun-modal .fun-message {
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.4);
+  padding: 10px 16px;
+  border-radius: 8px;
+  animation: bounceIn 1s 0.2s both;
+}
+
+@keyframes modalEnter {
+  0% { transform: scale(0.6) rotate(-15deg); opacity: 0; }
+  60% { transform: scale(1.05) rotate(3deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+/* Exit animation */
+.fun-modal.closing .modal-content {
+  animation: modalExit 0.5s forwards;
+}
+
+@keyframes modalExit {
+  0% { transform: scale(1) rotate(0); opacity: 1; }
+  100% { transform: scale(0.5) rotate(20deg); opacity: 0; }
+}
+
+/* Bounce effect for elements */
+@keyframes bounceIn {
+  0% { transform: translateY(50px); opacity: 0; }
+  60% { transform: translateY(-10px); opacity: 1; }
+  80% { transform: translateY(5px); }
+  100% { transform: translateY(0); }
+}
