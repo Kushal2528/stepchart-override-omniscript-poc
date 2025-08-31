@@ -20,7 +20,7 @@ export default class StepChartItemsOverride extends OmniscriptStepChartItems
     }
     
     handleStepClick(event){
-        if(this.isAllowed){
+        if(this.currentIndex != this.lastStepIndex){
             super.handleStepClick(event);
         }
         else{
